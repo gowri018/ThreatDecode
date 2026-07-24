@@ -1,0 +1,11 @@
+{
+  "model_type": "Text Phishing Classifier",
+  "algorithm": "RandomForestClassifier",
+  "training_date": "2026-07-24T20:53:11.861078",
+  "accuracy": 1.0,
+  "training_samples": 20,
+  "phishing_samples": 10,
+  "legitimate_samples": 10,
+  "feature_count": 24,
+  "version": "1.0.0"
+}

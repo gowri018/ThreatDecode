@@ -1,0 +1,20 @@
+moderate risks:
+	https://portal.example.link/login/verify/security/check/history
+	http://http.badssl.com/login/verify/reset
+	http://a.b.c.http.badssl.com/login/verify/update/account
+	http://signin.update.portal.neverssl.com/verify/user/session
+	http://httpforever.com/path/with/many/segments/login/verify
+
+high risks:
+	http://www.shadetreetechnology.com/V4/validation/ba4b8bddd7958ecb8772c836c2969531
+	http://appleid.apple.com-app.es/
+	http://html.house/l7ceeid6.html
+	http://vufd.hyperphp.com/amzn
+
+
+benign:
+	https://www.lifewire.com/tcp-port-21-818146
+	https://www.missfiga.com/
+	https://www.chiefarchitect.com/
+	http://sophie-world.com/games/port-and-starboard
+	
